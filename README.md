@@ -24,7 +24,7 @@ pip install ax
 
 ## الكلمات اللي بتضيفها
 
-**2314 عنصراً عربياً** (الدوال: 1836، الثوابت: 478).
+**2311 عنصراً عربياً** (الدوال: 1836، الثوابت: 475).
 
 | الكلمة | تقابل في Python | النوع |
 |---|---|---|
@@ -2207,9 +2207,6 @@ pip install ax
 | `منصة_اكس_ميتريكس_برانين_طبّق_MAP_KEY` | `ax.metrics.branin_map.MAP_KEY` | ثابت |
 | `منصة_اكس_ميتريكس_تشيميستري_تشيميستري_بروبليم_نوع_ديريكت_اريلاتيون` | `ax.metrics.chemistry.ChemistryProblemType.DIRECT_ARYLATION` | ثابت |
 | `منصة_اكس_ميتريكس_تشيميستري_تشيميستري_بروبليم_نوع_سوزوكي` | `ax.metrics.chemistry.ChemistryProblemType.SUZUKI` | ثابت |
-| `منصة_اكس_ميتريكس_تينسوربورد_MAP_KEY` | `ax.metrics.tensorboard.MAP_KEY` | ثابت |
-| `منصة_اكس_ميتريكس_تينسوربورد_RUN_ميتاداتا_KEY` | `ax.metrics.tensorboard.RUN_METADATA_KEY` | ثابت |
-| `منصة_اكس_ميتريكس_تينسوربورد_سموثينج_افتراضي` | `ax.metrics.tensorboard.SMOOTHING_DEFAULT` | ثابت |
 | `منصة_اكس_ميتريكس_سكليرن_سكليرن_داتاسيت_بوستون` | `ax.metrics.sklearn.SklearnDataset.BOSTON` | ثابت |
 | `منصة_اكس_ميتريكس_سكليرن_سكليرن_داتاسيت_ديجيتس` | `ax.metrics.sklearn.SklearnDataset.DIGITS` | ثابت |
 | `منصة_اكس_ميتريكس_سكليرن_سكليرن_داتاسيت_كانسير` | `ax.metrics.sklearn.SklearnDataset.CANCER` | ثابت |
